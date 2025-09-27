@@ -1,4 +1,4 @@
-# Quantum Key Distribution Simulator (QKD-Sim)
+# BB84 Simulator (QKD-Simulator for BB84 protocol)
 
 A **Minimum Viable Product (MVP)** web-based simulator for **Quantum Key Distribution (QKD)** using the **BB84 protocol**.  
 This project is designed primarily as a **learning tool** to help students, researchers, and enthusiasts **understand the BB84 protocol** and **simulate its working** with real-time visualizations.
